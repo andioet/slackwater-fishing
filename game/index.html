@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slackwater — one day, three spots, every fish counts</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314425e'/%3E%3Cpath d='M5 17c4-5 10-7 15-4l6-4c-1 4-1 8 0 12l-6-4c-5 3-11 1-15 0z' fill='%23f2b134'/%3E%3Ccircle cx='11' cy='15' r='1.8' fill='%2317202a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="stage">
+  <header id="topbar">
+    <div class="brand">🎣 SLACKWATER</div>
+    <nav id="spots" aria-label="Fishing spots"></nav>
+    <div id="hud" class="hud"></div>
+    <div class="top-actions">
+      <button id="btn-shop" class="chip-btn" title="Tackle shop and log (S)">🧺 Shop</button>
+      <button id="btn-pause" class="chip-btn" title="Pause (P)">⏸</button>
+      <button id="btn-sound" class="chip-btn" title="Mute (M)">🔊</button>
+      <button id="btn-help" class="chip-btn" title="How to play (?)">?</button>
+    </div>
+  </header>
+  <main id="pond">
+    <canvas id="game" width="1280" height="720" aria-label="Slackwater fishing pond"></canvas>
+    <div id="overlay" class="hidden"></div>
+    <div id="toast" class="hidden" role="status"></div>
+    <div id="hint"></div>
+  </main>
+  <p id="aria-status" class="sr-only" aria-live="polite"></p>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
